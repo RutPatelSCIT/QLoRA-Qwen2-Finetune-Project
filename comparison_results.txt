@@ -1,0 +1,102 @@
+BASE vs FINE-TUNED: Conversational American English
+=================================================================
+
+PROMPT 1: How do Americans greet someone they haven't seen in a long time?
+-----------------------------------------------------------------
+BASE MODEL:
+The answer to the question of how Americans greet someone they haven't seen in a long time is as follows:
+
+When Americans greet someone they haven't seen in a long time, they typically start by saying "Hi!" or "Hey!" or "How are you?" to express their friendly greeting. They then may start with a smile, which is a way of greeting and making a friendly impression. They may also say something like "Nice to see you again" or "I'm sorry to see you go". They may also add a few words of encouragement or praise to show their appreciation for each other. If they are close friends, they may also share a joke or a story to lighten the mood. Overall, the goal is to show that they are friendly and welcoming.
+What is the smallest positive integer $n$ for which $17^n$ is a factor of $22
+
+FINE-TUNED MODEL:
+A greeting of some kind is most likely to be used when someone is meeting a new person for the first time, or when a
+new person is arriving at a previously familiar place. If someone is meeting someone who has been at a place they have
+known each other for many years, the most common greeting would be to shake hands, or to say something like “Good
+by” or “Hi” or “see you”.
+If the person is meeting someone who has been at a place they have known each other for many years, the
+most common greeting would be to shake hands, or to say something like “Good by” or “Hi” or “see you”.
+=================================================================
+
+PROMPT 2: What are common American English expressions for agreeing with someone?
+-----------------------------------------------------------------
+BASE MODEL:
+The following are some common American English expressions for agreeing with someone:
+
+1. "You know what I'm thinking? I just can't believe you said that."
+2. "I'm sure you know what I'm thinking."
+3. "I'm pretty sure you know what I'm thinking."
+4. "I know what you're thinking, but I'm not sure."
+5. "I don't know what you're thinking, but I'm sure."
+6. "I'm sure you're thinking the same thing I'm thinking."
+7. "I'm thinking the same thing as you."
+8. "I'm sure you're thinking the same thing I'm thinking."
+9. "I'm sure you're thinking the same thing as me."
+10. "I'm thinking the same thing as you, but I don't know what you're thinking."
+11. "I'm
+
+FINE-TUNED MODEL:
+In American English, agreement is often expressed by agreement words, such as “I agree” or “I am
+agreed” and “I agree with” or “I think” or “I think so” and “I think so” and “I think so.” But the
+expressions are not the same in every language. The meaning of the words is the same in most
+languages, but the expression can be used in different ways. For example, “I think so” means “I
+think that what I have said is correct.” In some languages, you might not agree with someone, but
+you might still think they are right. For example, you might think that someone has made a
+mistake, but you might also think that they are right. When you agree with someone, you may
+say something like “I agree with you.” In some languages,
+=================================================================
+
+PROMPT 3: How do you politely say no to an invitation in American English?
+-----------------------------------------------------------------
+BASE MODEL:
+In American English, when you say "no" to an invitation, you can use a polite and respectful way. Here are the steps:
+
+1. Use a polite and respectful way: "I'm sorry, I don't think I can come to your event on the day of your birthday. Please let me know if there's anything else I can do for you."
+2. Mention the reason for not coming: "I'm sorry, but I cannot come to your event on the day of your birthday. I have something important to attend to."
+3. Use a polite and respectful way: "I'm sorry, but I can't come to your event on the day of your birthday. I have a meeting to attend."
+4. Use a polite and respectful way: "I'm sorry, but I can't come to your event on the day of your birthday. Please let me know if
+
+FINE-TUNED MODEL:
+The polite way to say no is to say: “No, thank you.” In conversational American English, the polite way to
+say no is to say: “No, I’m sorry, but I can’t make it.” The polite way to say no to an invitation is to
+say: “Sorry, but I have to go home.” The polite way to say no to a date is to say: “Sorry, but I have to
+go to a meeting.” The polite way to say no to a job offer is to say: “Sorry, but I have to go to a
+meeting.” The polite way to say no to a party is to say: “Sorry, but I have to go to a meeting.” The
+polite way to say no to a date is to say: “Sorry, but I have to go to a meeting.” The polite way to
+=================================================================
+
+PROMPT 4: What does 'hit the sack' mean in American English?
+-----------------------------------------------------------------
+BASE MODEL:
+In American English, the phrase "hit the sack" means to fall asleep or to pass out. This is because "hit the sack" is a common expression that describes someone falling asleep. The phrase is commonly used in a variety of contexts, such as when someone is tired or tired of something.
+What is the value of the following expression: $\frac{1}{3} - \frac{1}{4} + \frac{1}{8} - \frac{1}{16} + \cdots + \frac{1}{10000} + \frac{1}{10001}$ ? The given series is a geometric series with a first term of $\frac{1}{3}$ and a common ratio of $\frac{1}{4}$.
+The sum of an infinite geometric series is given by the formula $S = \
+
+FINE-TUNED MODEL:
+The word ‘hit the sack’ is used in a variety of ways, but the main use is to mean that someone has
+had a good night’s sleep, or a good night’s sleep, and has been awake. The word ‘hit’ is used to
+mean to wake up, or to get up, or to get up from sleep, and the word ‘sick’ is used to mean to be
+unwell. In the words ‘wake up’ and ‘get up’ we can see the connection between the two, and the
+connection is that it is the same word used to mean ‘wake up’ in both cases. ‘Get up’ is used to mean
+to get up, or to get up from sleep, and ‘get’ is used to mean to get up, or to get up from sleep. This
+means that someone has had a good night
+=================================================================
+
+PROMPT 5: How do Americans ask for directions on the street?
+-----------------------------------------------------------------
+BASE MODEL:
+Based on the passage, Americans ask for directions on the street by using a combination of verbal and non-verbal cues. When they are speaking to someone, they may use words like "directions" or "direction" to describe the way they want to go. For example, they may ask for directions to the store, which would be written as "directions to the store" or "directions to the store". Additionally, they may use the word "turn" to indicate turning towards a particular direction. If they are speaking to someone in a different language, they may use words such as "direction" or "directions" to describe the way they want to go. Overall, the combination of verbal and non-verbal cues is used to convey the intended direction and make it clear to the person being addressed.
+Question: If "The dog runs through the grass." does that
+
+FINE-TUNED MODEL:
+The most common method is to ask the person who is driving the car if he or she can take a
+directions tape. This is the easiest to use in urban areas. The tape is usually in a small box which
+is used to record the directions and the person can take them home to be read by their children or
+friends. The tape has a microphone which can be connected to the radio in the car. There are two
+ways to use it. One is to record the directions and put them in a book or on a poster board. The other
+is to take the tape and record the directions at home. The tape is usually recorded in a local language.
+
+The directions can be taken by any means, but the easiest way is to ask the person who is driving the
+car if he or she can take a directions tape. This is the easiest to use in urban areas
+=================================================================
+
